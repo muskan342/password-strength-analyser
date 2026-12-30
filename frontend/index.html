@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Analyser</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Password Strength Analyser</h1>
+        <p class="subtitle">Evaluate your password security</p>
+
+        <div class="input-box">
+            <label for="password">Enter your password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Enter a test password"
+                autocomplete="off"
+            >
+
+            <button id="analyseBtn" onclick="analysePassword()">
+                Analyse Password
+            </button>
+        </div>
+
+        <div id="result" class="result hidden">
+
+            <h2>Security Report</h2>
+
+            <div class="score">
+                <span id="score">0</span>/100
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <h3 id="strength">Strength</h3>
+
+            <div class="details">
+                <p>Password Length: <span id="length">0</span></p>
+                <p>Estimated Entropy: <span id="entropy">0</span> bits</p>
+            </div>
+
+            <h3>Recommendations</h3>
+
+            <ul id="suggestions"></ul>
+
+        </div>
+
+        <p id="error" class="error"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
